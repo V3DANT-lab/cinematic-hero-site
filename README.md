@@ -35,7 +35,7 @@ bun run build
 bun run start
 ```
 
-The project is configured for a standalone Next.js output. The `public/hero/frames` directory contains the frame assets used by the cinematic hero sequence.
+The project is configured for a static Next.js export. The `public/hero/frames` directory contains the frame assets used by the cinematic hero sequence.
 
 ## Available scripts
 
@@ -48,4 +48,6 @@ The project is configured for a standalone Next.js output. The `public/hero/fram
 
 ## Deployment
 
-The site is ready to deploy on Netlify as a Next.js application. Configure the build command as `bun run build` and use the repository root as the project directory.
+The live site is available at [https://cinematic-hero-site.netlify.app](https://cinematic-hero-site.netlify.app).
+
+The site is ready to deploy on Netlify as a static Next.js application. Configure the build command as `bun run build` and publish the generated `out` directory.
